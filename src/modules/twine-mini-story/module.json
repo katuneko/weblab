@@ -1,0 +1,8 @@
+{
+  "id": "twine-mini-story",
+  "title": "Twine: Mini Story",
+  "type": "twine",
+  "entry": "./index.ts",
+  "tags": ["twine", "story"],
+  "description": "Embedded branching snippet with restart support."
+}

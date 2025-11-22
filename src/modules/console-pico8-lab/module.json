@@ -1,0 +1,8 @@
+{
+  "id": "console-pico8-lab",
+  "title": "Console: PICO-8 Lab",
+  "type": "console",
+  "entry": "./index.ts",
+  "tags": ["console", "pico8", "tic80"],
+  "description": "Cartridge lineup, notes, and quick launch targets for PICO-8/TIC-80."
+}

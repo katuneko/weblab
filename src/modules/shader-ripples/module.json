@@ -1,0 +1,8 @@
+{
+  "id": "shader-ripples",
+  "title": "Shader: Ripples",
+  "type": "shader",
+  "entry": "./index.ts",
+  "tags": ["shader", "glsl", "webgl"],
+  "description": "Minimal GLSL playground with live fragment compilation."
+}

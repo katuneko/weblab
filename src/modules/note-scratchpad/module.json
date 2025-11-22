@@ -1,0 +1,8 @@
+{
+  "id": "note-scratchpad",
+  "title": "Note: Scratchpad",
+  "type": "note",
+  "entry": "./index.ts",
+  "tags": ["note"],
+  "description": "Lightweight text area with autosave."
+}

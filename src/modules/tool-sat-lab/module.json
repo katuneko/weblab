@@ -1,0 +1,8 @@
+{
+  "id": "tool-sat-lab",
+  "title": "Tool: SAT Lab",
+  "type": "tool",
+  "entry": "./index.ts",
+  "tags": ["tool", "sat", "puzzle"],
+  "description": "Small CNF sandbox with brute force solver and storage."
+}

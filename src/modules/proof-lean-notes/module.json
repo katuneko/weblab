@@ -1,0 +1,8 @@
+{
+  "id": "proof-lean-notes",
+  "title": "Proof: Lean Notes",
+  "type": "proof",
+  "entry": "./index.ts",
+  "tags": ["proof", "lean"],
+  "description": "Track theorem puzzles with status and snippets."
+}

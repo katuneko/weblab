@@ -1,0 +1,8 @@
+{
+  "id": "game-orb-catcher",
+  "title": "Game: Orb Catcher",
+  "type": "game",
+  "entry": "./index.ts",
+  "tags": ["game", "canvas"],
+  "description": "Tiny reflex game with best streak storage."
+}
